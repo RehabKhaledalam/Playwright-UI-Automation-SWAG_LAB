@@ -1,0 +1,22 @@
+{
+  "credentials": {
+    "ValidUserName": "standard_user",
+    "ValidPassword": "secret_sauce",
+    "InValidUserName": "standard_user",
+    "InValidPassword": "secret_sauce"
+  },
+  "settings": {
+    "numberToAdd": 3,
+    "EmptyCart": 0
+  },
+  "products": [
+    "Sauce Labs Backpack",
+    "Sauce Labs Bike Light"
+  ],
+  "checkoutInfo": {
+    "firstName": "Nor",
+    "lastName": "Ahmed",
+    "postalCode": "12345"
+  }
+
+}
